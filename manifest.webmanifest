@@ -1,7 +1,7 @@
 {
   "name": "App Entreno",
   "short_name": "Entreno",
-  "description": "Registro personal de entrenamientos",
+  "description": "Registro personal de entrenamientos V7.4",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
